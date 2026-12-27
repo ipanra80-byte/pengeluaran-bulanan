@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Money Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Money Manager</h1>
+        <p>Pengelolaan Keuangan Bulanan</p>
+    </header>
+
+    <section class="salary">
+        <p>Gaji Bulanan</p>
+        <h2>Rp5.000.000</h2>
+    </section>
+
+    <section class="summary">
+        <div class="card">
+            <p>Total Pengeluaran</p>
+            <h3 id="total">Rp0</h3>
+        </div>
+
+        <div class="card">
+            <p>Sisa Gaji</p>
+            <h3 id="sisa">Rp5.000.000</h3>
+        </div>
+    </section>
+
+    <section>
+        <h3>Tambah Pengeluaran</h3>
+
+        <input type="text" id="nama"
+            placeholder="Nama pengeluaran">
+
+        <select id="kategori">
+            <option value="">Pilih kategori</option>
+            <option value="Makanan">Makanan</option>
+            <option value="Transportasi">Transportasi</option>
+            <option value="Internet">Internet</option>
+            <option value="Pendidikan">Pendidikan</option>
+            <option value="Hiburan">Hiburan</option>
+            <option value="Kebutuhan">Kebutuhan lainnya</option>
+        </select>
+
+        <input type="number" id="jumlah"
+            placeholder="Jumlah pengeluaran">
+
+        <label for="tanggal">Tanggal pengeluaran</label>
+        <input type="date" id="tanggal">
+
+        <button onclick="tambahPengeluaran()">
+            Tambah Pengeluaran
+        </button>
+    </section>
+
+    <section>
+        <h3>Laporan Bulanan</h3>
+        <input type="month" id="bulan" onchange="tampilkanData()">
+    </section>
+
+    <section>
+        <h3>Daftar Pengeluaran</h3>
+        <ul id="daftar"></ul>
+    </section>
+
+    <section>
+        <h3>Grafik Pengeluaran per Kategori</h3>
+        <div id="grafik"></div>
+    </section>
+
+    <section>
+        <h3>Penggunaan Gaji</h3>
+        <div class="progress">
+            <div id="bar"></div>
+        </div>
+        <p id="persen">0% dari gaji digunakan</p>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
